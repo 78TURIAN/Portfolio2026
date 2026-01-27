@@ -1,9 +1,9 @@
 import Header from "./composants/Header";
 
-export default function Api() {
+export default function Api({ theme, setTheme }) {
   return (
     <div>
-      <Header />
+      <Header theme={theme} setTheme={setTheme} />
       <p>api</p>
     </div>
   );
